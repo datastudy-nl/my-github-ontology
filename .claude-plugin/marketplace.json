@@ -1,0 +1,25 @@
+{
+  "name": "my-github-ontology",
+  "owner": {
+    "name": "Lars Cornelissen"
+  },
+  "metadata": {
+    "description": "Turn a GitHub account into a knowledge graph and a shareable profile card."
+  },
+  "plugins": [
+    {
+      "name": "my-github-ontology",
+      "source": "./plugins/my-github-ontology",
+      "description": "Build a markdown knowledge graph of what a GitHub user knows, and render it as a profile card and graph poster (SVG and PNG).",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": [
+        "github",
+        "profile",
+        "knowledge-graph",
+        "obsidian",
+        "readme"
+      ]
+    }
+  ]
+}

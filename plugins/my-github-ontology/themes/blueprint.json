@@ -1,0 +1,22 @@
+{
+  "label": "Blueprint",
+  "mode": "light",
+  "pair": "terminal",
+  "background": "#eef4fb",
+  "background2": "#dfeaf7",
+  "panel": "#f8fbff",
+  "text": "#0b2545",
+  "muted": "#3d5a80",
+  "accent": "#1d4ed8",
+  "edge": "#6b8bb3",
+  "font": "'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace",
+  "kinds": {
+    "language": "#c2410c",
+    "framework": "#1d4ed8",
+    "library": "#15803d",
+    "tool": "#be123c",
+    "platform": "#6d28d9",
+    "domain": "#a16207",
+    "concept": "#0f766e"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "label": "Midnight",
+  "mode": "dark",
+  "pair": "paper",
+  "background": "#0d1117",
+  "background2": "#161b2e",
+  "panel": "#1b2233",
+  "text": "#f0f3f8",
+  "muted": "#a3adbf",
+  "accent": "#c4a7ff",
+  "edge": "#8b9bb8",
+  "font": "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif",
+  "kinds": {
+    "language": "#ffb454",
+    "framework": "#7cc4ff",
+    "library": "#9be59b",
+    "tool": "#ff8fa3",
+    "platform": "#c4a7ff",
+    "domain": "#ffe27a",
+    "concept": "#6ee7d8"
+  }
+}

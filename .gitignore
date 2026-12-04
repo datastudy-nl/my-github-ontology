@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.venv/
+/ontology*/
+/tmp/
+
+.DS_Store
+.env
+*.egg-info/

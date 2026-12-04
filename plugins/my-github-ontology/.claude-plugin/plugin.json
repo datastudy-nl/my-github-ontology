@@ -1,0 +1,17 @@
+{
+  "name": "my-github-ontology",
+  "version": "0.1.0",
+  "description": "Build a markdown knowledge graph of what a GitHub user knows, and render it as a profile card and graph poster (SVG and PNG).",
+  "author": {
+    "name": "Lars Cornelissen"
+  },
+  "license": "MIT",
+  "keywords": [
+    "github",
+    "profile",
+    "knowledge-graph",
+    "obsidian",
+    "readme"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

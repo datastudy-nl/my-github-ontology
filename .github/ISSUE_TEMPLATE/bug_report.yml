@@ -1,0 +1,29 @@
+name: Bug report
+description: Something broke or rendered wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      placeholder: /my-github-ontology:render --theme paper --portrait
+      render: text
+  - type: textarea
+    id: output
+    attributes:
+      label: Error output or screenshot
+      description: Remove tokens and private repo names before pasting.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: plugin 0.1.0, Claude Code 2.x, uv 0.x, macOS 15
+    validations:
+      required: true

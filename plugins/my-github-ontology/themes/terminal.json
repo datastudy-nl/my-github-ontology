@@ -1,0 +1,22 @@
+{
+  "label": "Terminal",
+  "mode": "dark",
+  "pair": "blueprint",
+  "background": "#050805",
+  "background2": "#0b140c",
+  "panel": "#0e1a10",
+  "text": "#d9ffd9",
+  "muted": "#7fbf86",
+  "accent": "#39ff88",
+  "edge": "#3f7a4a",
+  "font": "'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace",
+  "kinds": {
+    "language": "#39ff88",
+    "framework": "#4fd1ff",
+    "library": "#b8ff5c",
+    "tool": "#ffcc33",
+    "platform": "#ff7af0",
+    "domain": "#ff9f43",
+    "concept": "#a0a8ff"
+  }
+}
